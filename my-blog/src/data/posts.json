@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "getting-started-with-react-router",
+    "title": "Getting Started with React Router",
+    "excerpt": "Learn how to add pages and navigation to your React app.",
+    "body": "React Router lets you show different components for different URLs without reloading the page. You define routes and use Link to move between them.",
+    "publishedAt": "2026-12-01",
+    "tags": ["react", "routing"]
+  },
+  {
+    "slug": "understanding-usestate",
+    "title": "Understanding useState",
+    "excerpt": "State lets your components remember information.",
+    "body": "useState returns the current value and a function to update it. Calling that function renders the component again.",
+    "publishedAt": "2026-12-05",
+    "tags": ["react", "hooks"]
+  },
+  {
+    "slug": "useeffect-made-simple",
+    "title": "useEffect Made Simple",
+    "excerpt": "Keep your component in sync with things outside React.",
+    "body": "useEffect runs after React renders. The dependency array controls when it runs again.",
+    "publishedAt": "2026-12-10",
+    "tags": ["react", "hooks"]
+  },
+  {
+    "slug": "dynamic-routes-and-url-params",
+    "title": "Dynamic Routes and URL Params",
+    "excerpt": "Show a different post for each URL using one component.",
+    "body": "A route such as /posts/:slug matches many URLs. The useParams hook gives you the slug.",
+    "publishedAt": "2026-12-15",
+    "tags": ["react", "routing"]
+  },
+  {
+    "slug": "css-flexbox-basics",
+    "title": "CSS Flexbox Basics",
+    "excerpt": "Arrange items in rows and columns with a few lines of CSS.",
+    "body": "Set display to flex on a container, then use justify-content, align-items and gap.",
+    "publishedAt": "2026-12-20",
+    "tags": ["css", "layout"]
+  }
+]
